@@ -64,5 +64,115 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gurbani Soul (Hukamnama API) is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://gurbanisoul.com
+Gurbani Soul provides a free, public API delivering the daily Hukamnama from the Sri Harmandir Sahib in Amritsar. The service offers the complete verses of the Guru Granth Sahib Ji, cited by Ang, in JSON format without requiring authentication, keys, or accounts. It is intended for developers building applications that need authentic Sikh scripture content, and it is supported by a simple HTTP endpoint that returns the current day's text along with metadata.
+
+**Areas:** Company · API · Sikhism · Religion · Scripture
+
+## Gurbani Soul (Hukamnama API) on APIs.io
+
+Everything profiled for Gurbani Soul (Hukamnama API) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gurbanisoul-com/](https://apis.io/providers/gurbanisoul-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Hukamnama API](https://apis.io/apis/gurbanisoul-com/hukamnama-api/) — Public API delivering the daily Hukamnama from Sri Harmandir Sahib in Amritsar.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Gurbani Soul (Hukamnama API) Agentic Access](https://apis.io/agentic-access/gurbanisoul-com/gurbanisoul-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Gurbani Soul (Hukamnama API) API Rules](https://apis.io/rules/gurbanisoul-com/gurbanisoul-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Gurbani Soul (Hukamnama API) Domain Security](https://apis.io/security/gurbanisoul-com/gurbanisoul-com-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Gurbani Soul (Hukamnama API) Rate Limits](https://apis.io/rate-limits/gurbanisoul-com/gurbanisoul-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://gurbanisoul.com)
+- [Documentation](https://gurbanisoul.com/en/developers)
+- [API reference](https://gurbanisoul.com/openapi/hukamnama.json)
+- [Support](https://gurbanisoul.com/en/support)
+- [Changelog](https://docs.gurbanisoul.com/api/changelog/)
+- [Privacy policy](https://gurbanisoul.com/en/privacy)
+
+## API Evangelist rating
+
+**Kin Score 27.7** — thin · rubric 0.34.0 · scored 2026-12-08
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 0.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 31.4 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 8.5 |
+
+**Agent readiness 11.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gurbanisoul-com/](https://apis.io/providers/gurbanisoul-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Gurbani Soul (Hukamnama API): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gurbanisoul-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
